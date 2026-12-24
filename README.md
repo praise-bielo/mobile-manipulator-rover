@@ -1,4 +1,4 @@
-# Mobile Manipulator Rover
+# mobile-manipulator-rover
 
 A remote-controlled 4-wheel rover with a 5-DOF robotic arm, 3D-printed and run on ROS 2, with collision detection that stops the arm on impact.
 
