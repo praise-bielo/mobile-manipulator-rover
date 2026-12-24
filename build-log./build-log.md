@@ -20,7 +20,7 @@ Nothing yet.
 How to create a file on GitHub.
 
 **Next:**
-Set up the hexapod repo and start Python.
+Start Python.
 
 **Photos/video:**
 None yet.
