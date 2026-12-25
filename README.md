@@ -1,7 +1,6 @@
 # mobile-manipulator-rover
 
-A remote-controlled 4-wheel rover with a 5-DOF robotic arm, 3D-printed and run on ROS 2, with collision detection that stops the arm on impact.
-
+A remote-controlled 4-wheel rover with a 5-DOF robotic arm, 3D-printed and running ROS 2 on a Raspberry Pi 5.
 **Status:** Planning. Learning Python, then setting up ROS 2 and Gazebo to get the rover base driving in simulation.
 
 ## Goals
